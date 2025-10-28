@@ -11,7 +11,7 @@
 }
 
 body {
-  background-color: #000000;
+  background-color: hsl(0, 0%, 10%);
   overflow: hidden;
 }
 
@@ -31,7 +31,7 @@ body {
 }
 
 .nav-content {
-  background-color: hsl(0, 0%, 5%);
+  background-color: hsl(0, 0%, 12%);
   height: 100vh;
   width: calc(100vw * 1 / 6);
   position: relative;
@@ -118,10 +118,10 @@ li a {
 .input-section input {
   outline: none;
   color: #ffffff;
-  flex: 20;
+  flex: 22;
   padding: 8px 10px;
   font-size: 1rem;
-  background: hsl(0, 0%, 10%);
+  background: hsl(0, 0%, 22%);
   border: none;
   border-radius: 5px;
 }
@@ -132,11 +132,11 @@ li a {
   font-size: 20px;
   color: #000000;
   border: none;
-  border-radius: 10px;
+  border-radius: 6px;
 }
 
 .tasks-box {
-  background-color: hsl(0, 0%, 5%);
+  background-color: hsl(0, 0%, 15%);
   height: 40vh;
   border-radius: 8px;
   padding: 30px;
