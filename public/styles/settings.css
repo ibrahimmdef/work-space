@@ -131,7 +131,7 @@ li a {
 
 .time-content {
   display: flex;
-  gap: 100px;
+  gap: 10vw;
   margin-top: 20px;
 }
 
